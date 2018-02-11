@@ -1,5 +1,5 @@
-ary::map() mapping keys to values by given method \\
-Open file ary.php in folder ./ary \\
+ary::map() mapping keys to values by given method <br/>
+Open file ary.php in folder ./ary <br/>
 
 ``
 public static function map(array $array, $method) {
