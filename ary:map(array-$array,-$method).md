@@ -1,4 +1,4 @@
-# ary::map()  Mapping keys to values by given method <br/>
+# ary::map(array $array, $method)  Mapping keys to values by given method   
 Open file ary.php in folder ./ary <br/>
 
 ``` php
