@@ -1,4 +1,4 @@
-## ary::filter()  Get elements that satisfy a given method from a given array.
+## ary::filter(array $array, $method)  Get elements that satisfy a given method from a given array.
 
 ***
 Open file ary.php in folder ./build 
