@@ -12,7 +12,7 @@ public static function map(array $array, $method) {
         system::add_error('ary::map()','missing_function','second parameter must be a function object');
       }
     }
-``
-Summary: Function accepts an array& a method and returns an array containing mapped values. 
-Description: Function put all keys and original values into the given method and sets the return values of the method as new values for the given array then returns the new array.
-Note: Function will output an error if the user does not give a valid method.
+``<br/ >
+Summary: Function accepts an array& a method and returns an array containing mapped values. <br/>
+Description: Function put all keys and original values into the given method and sets the return values of the method as new values for the given array then returns the new array.<br/>
+Note: Function will output an error if the user does not give a valid method.<br/>
